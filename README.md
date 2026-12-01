@@ -1,4 +1,17 @@
-# HXLoLis
+<p align="center">
+  <img src="docs/assets/banner.svg" alt="HXLoLis" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/submodule-10-bc8cff?style=flat-square&logo=git&logoColor=white">
+  <a href="https://github.com/HengXin666/HXLoLi"><img src="https://img.shields.io/badge/%E7%AB%99%E7%82%B9-HXLoLi-ff88ff?style=flat-square"></a>
+  <img src="https://img.shields.io/badge/%E5%86%85%E5%AE%B9-Music_%C2%B7_ANiMe_%C2%B7_imouto-58c4ff?style=flat-square">
+  <a href="https://github.com/HengXin666/HXLoLi-NaGaMe"><img src="https://img.shields.io/badge/%E6%8F%92%E4%BB%B6-NaGaMe-3fb950?style=flat-square"></a>
+</p>
+
+<p align="center"><b>HXLoLi 的总库.</b><br>站点, 内容仓, 插件和组件各自独立成库, 在这里用 submodule 挂到同一个父目录</p>
+
+---
 
 HXLoLis 是本地总览目录, 用来把 HXLoLi 站点以及它依赖的内容仓库放在同一个父目录下。这里不是 monorepo, 子目录里的项目仍然各自拥有独立的 Git 仓库。
 
