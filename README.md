@@ -19,15 +19,18 @@ HXLoLis 是本地总览目录, 用来把 HXLoLi 站点以及它依赖的内容�
 
 ```text
 HXLoLis/
-├── HXLoLi/          # 主站点, Docusaurus 博客/笔记/知识库
-├── HXLoLi-imouto/   # 私有内容仓库, 本地可明文编辑, 部署时加密
-├── HXLoLi-Music/    # 音乐和字幕相关资源
-└── HXLoLi-ANiMe/    # 动画数据相关资源
+├── blog/                # 博客生态, 四个仓库互为同级
+│   ├── HXLoLi/          # 主站点, Docusaurus 博客/笔记/知识库
+│   ├── HXLoLi-imouto/   # 私有内容仓库, 本地可明文编辑, 部署时加密
+│   ├── HXLoLi-Music/    # 音乐和字幕相关资源
+│   ├── HXLoLi-ANiMe/    # 动画数据相关资源
+│   └── .wt/             # 上面各仓库的 git worktree, 不入库
+└── components/          # 插件和组件仓库
 ```
 
 ## 本地预览私有内容
 
-在 `HXLoLis/HXLoLi` 中执行:
+在 `HXLoLis/blog/HXLoLi` 中执行:
 
 ```bash
 npm run dev:private
@@ -57,7 +60,7 @@ node scripts/encrypt-private.mjs -s ../HXLoLi-imouto -m deploy
 因为这里的子目录是独立仓库, 提交通常要进入对应子仓库分别提交:
 
 ```bash
-cd HXLoLi
+cd blog/HXLoLi
 git status
 git add .
 git commit -m "update site"

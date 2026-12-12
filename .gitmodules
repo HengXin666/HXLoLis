@@ -11,16 +11,16 @@
 	path = components/HX-UI
 	url = https://github.com/HengXin666/HX-UI.git
 [submodule "HXLoLi"]
-	path = HXLoLi
+	path = blog/HXLoLi
 	url = https://github.com/HengXin666/HXLoLi.git
 [submodule "HXLoLi-ANiMe"]
-	path = HXLoLi-ANiMe
+	path = blog/HXLoLi-ANiMe
 	url = https://github.com/HengXin666/HXLoLi-ANiMe.git
 [submodule "HXLoLi-Music"]
-	path = HXLoLi-Music
+	path = blog/HXLoLi-Music
 	url = https://github.com/HengXin666/HXLoLi-Music.git
 [submodule "HXLoLi-imouto"]
-	path = HXLoLi-imouto
+	path = blog/HXLoLi-imouto
 	url = https://github.com/HengXin666/HXLoLi-imouto.git
 [submodule "components/HX-AI-Review"]
 	path = components/HX-AI-Review

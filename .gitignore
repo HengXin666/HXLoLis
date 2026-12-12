@@ -5,3 +5,6 @@ scripts/.hx_code_quality/
 __pycache__/
 *.pyc
 node_modules
+# 旧路径软链, 让 dsh 里 cwd 记成旧路径的历史会话仍归到 blog/HXLoLi-Music
+/HXLoLi-Music
+/blog/.wt/
