@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/submodule-10-bc8cff?style=flat-square&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/submodule-11-bc8cff?style=flat-square&logo=git&logoColor=white">
   <a href="https://github.com/HengXin666/HXLoLi"><img src="https://img.shields.io/badge/%E7%AB%99%E7%82%B9-HXLoLi-ff88ff?style=flat-square"></a>
   <img src="https://img.shields.io/badge/%E5%86%85%E5%AE%B9-Music_%C2%B7_ANiMe_%C2%B7_imouto-58c4ff?style=flat-square">
   <a href="https://github.com/HengXin666/HXLoLi-NaGaMe"><img src="https://img.shields.io/badge/%E6%8F%92%E4%BB%B6-NaGaMe-3fb950?style=flat-square"></a>
@@ -19,15 +19,19 @@ HXLoLis 是本地总览目录, 用来把 HXLoLi 站点以及它依赖的内容�
 
 ```text
 HXLoLis/
-├── HXLoLi/          # 主站点, Docusaurus 博客/笔记/知识库
-├── HXLoLi-imouto/   # 私有内容仓库, 本地可明文编辑, 部署时加密
-├── HXLoLi-Music/    # 音乐和字幕相关资源
-└── HXLoLi-ANiMe/    # 动画数据相关资源
+├── blog/                # 博客生态, 各仓库互为同级
+│   ├── HXLoLi/          # 主站点, Docusaurus 博客/笔记/知识库
+│   ├── HXLoLi-imouto/   # 私有内容仓库, 本地可明文编辑, 部署时加密
+│   ├── HXLoLi-Music/    # 音乐和字幕相关资源
+│   ├── HXLoLi-ANiMe/    # 动画数据相关资源
+│   ├── HXLoLi-DeskLyrics/  # 桌面歌词播放器, 歌词与博客逐像素一致
+│   └── .wt/             # 上面各仓库的 git worktree, 不入库
+└── components/          # 插件和组件仓库
 ```
 
 ## 本地预览私有内容
 
-在 `HXLoLis/HXLoLi` 中执行:
+在 `HXLoLis/blog/HXLoLi` 中执行:
 
 ```bash
 npm run dev:private
@@ -57,7 +61,7 @@ node scripts/encrypt-private.mjs -s ../HXLoLi-imouto -m deploy
 因为这里的子目录是独立仓库, 提交通常要进入对应子仓库分别提交:
 
 ```bash
-cd HXLoLi
+cd blog/HXLoLi
 git status
 git add .
 git commit -m "update site"
