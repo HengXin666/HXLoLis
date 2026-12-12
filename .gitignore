@@ -8,3 +8,6 @@ node_modules
 # 旧路径软链, 让 dsh 里 cwd 记成旧路径的历史会话仍归到 blog/HXLoLi-Music
 /HXLoLi-Music
 /blog/.wt/
+# 博客子仓的临时 worktree (建在 blog/ 下的同级目录)
+/blog/*-wt-*/
+/blog/HXLoLi-Music-imgfix/
