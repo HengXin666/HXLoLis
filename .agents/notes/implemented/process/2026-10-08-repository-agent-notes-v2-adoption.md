@@ -11,8 +11,8 @@ Decision-ID: repository-agent-notes-v2-adoption
 - `.agents/skills/hx-agent-notes/scripts/triage/note-triage.py`
 - `.agents/skills/hx-ui-system/assets/components/utils.ts`
 - `.agents/skills/hx-ui-system/scripts/check-contract.ts`
-- `components/HX-Blueprint-Demo/src/DshDemo.tsx`
-- `components/HX-Blueprint-Demo/src/dsh/build.ts`
+- `apps/HX-Blueprint-Demo/src/DshDemo.tsx`
+- `apps/HX-Blueprint-Demo/src/dsh/build.ts`
 
 ## Problem
 

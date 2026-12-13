@@ -7,8 +7,8 @@ Decision-ID: scope-producer
 
 ## Code
 
-- `components/HX-Sagasu/src/recall.ts`
-- `components/HX-Sagasu/src/adapters/scope-probes.ts`
+- `infra/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/src/adapters/scope-probes.ts`
 
 ## Problem
 
@@ -83,7 +83,7 @@ Telegram 的频道名规则是平台约束（5-32 字符、只含字母数字下
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **272 tests / 272 pass / 0 fail**（新增 5 条）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **272 tests / 272 pass / 0 fail**（新增 5 条）
 - **端到端实测（不传 `ctx.scope`）**：
   ```
   "durov telegram"

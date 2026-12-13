@@ -7,8 +7,8 @@ Decision-ID: applicability-is-not-failure
 
 ## Code
 
-- `components/HX-Sagasu/src/recall.ts`
-- `components/HX-Sagasu/src/adapters/adapter.ts`
+- `infra/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/src/adapters/adapter.ts`
 
 ## Problem
 
@@ -53,7 +53,7 @@ recall('Rust 所有权') → 第1层 6条 | 失败: telegram-public=telegram/uns
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **164 tests / 164 pass / 0 fail**（新增 4 项）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **164 tests / 164 pass / 0 fail**（新增 4 项）
 - **真网络端到端**：裸查询 → `telegram-public=not-applicable`、第 1 层 6 条；带 `scope:['channel']` → 第 1 层 9 条、零失败、返回 `https://t.me/durov/525` 等真实消息
 - 新增测试：裸查询下是不适用而非失败、给出作用域后真的被调用、不需要作用域的来源不受门控影响、`adapterFetcherEntries` 暴露 scope 而 `adapterFetchers` 丢掉它
 - **一处失败的自省**：本轮第一次用 Python 脚本做三处替换时，第三个锚点因引号转义不匹配而**静默失败**测试仍然全绿，因为缺的只是那条判定。**是随后的行为验证（`not-applicable` 没出现）抓到了它，而不是测试。** 教训: 脚本化编辑后必须**验证行为**，不能只看测试是否通过"没报错"与"改动生效"是两件事。

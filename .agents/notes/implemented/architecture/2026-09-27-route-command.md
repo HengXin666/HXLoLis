@@ -7,8 +7,8 @@ Decision-ID: route-command
 
 ## Code
 
-- `components/HX-Sagasu/scripts/sagasu.ts`
-- `components/HX-Sagasu/tests/route-cli.test.ts`
+- `infra/HX-Sagasu/scripts/sagasu.ts`
+- `infra/HX-Sagasu/tests/route-cli.test.ts`
 
 ## Problem
 
@@ -88,7 +88,7 @@ $ sagasu route "GPT 文生图 提示词"
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **315 tests / 315 pass / 0 fail**（新增 4 条）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **315 tests / 315 pass / 0 fail**（新增 4 条）
 - **四个测试**：字段完整性 / 跳过**每个都有理由** / 空查询不崩 / **与 recall 共用同一个 `routeSources`**
 - **可发现性**: `sagasu`（无参数）现在列出 **6 个子命令**，`route` 含在内
 - **三场景实测**:

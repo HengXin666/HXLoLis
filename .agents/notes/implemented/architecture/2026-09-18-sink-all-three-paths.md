@@ -7,8 +7,8 @@ Decision-ID: sink-all-three-paths
 
 ## Code
 
-- `components/HX-Sagasu/scripts/sagasu.ts`
-- `components/HX-Sagasu/src/sink.ts`
+- `infra/HX-Sagasu/scripts/sagasu.ts`
+- `infra/HX-Sagasu/src/sink.ts`
 
 ## Problem
 
@@ -88,7 +88,7 @@ const quote = String(t.text ?? '').trim()   // 不是 normalizedText
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **255 tests / 255 pass / 0 fail**（新增 4 条）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **255 tests / 255 pass / 0 fail**（新增 4 条）
 - **帖子沉淀实测**（真实 B站 `BV1GJ411x7h7`，11 楼）：
   ```
   账本 /tmp/th.jsonl: 卡 0 → 10（新增 10，太短跳过 1，无原文 0）

@@ -7,8 +7,8 @@ Decision-ID: sediment-append-only-ledger
 
 ## Code
 
-- `components/HX-Sagasu/scripts/ingest-truth.ts`
-- `components/HX-Sagasu/src/ledger.ts`
+- `infra/HX-Sagasu/scripts/ingest-truth.ts`
+- `infra/HX-Sagasu/src/ledger.ts`
 
 ## Problem
 
@@ -55,7 +55,7 @@ HX-Sagasu 的第四个目标是"把检索结果沉淀为可复用、可全量重
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **41 tests / 41 pass / 0 fail**；
+- `bash infra/HX-Sagasu/scripts/test.sh` → **41 tests / 41 pass / 0 fail**；
 - 身份契约逐项有测试：`tokenizerId 变化 → 重建`、`sourceDigest 变 → 重建`、`身份相符时不重建`、`索引损坏 → 直接重建`、`embedder 进身份`；
 - **2 字中文查询**（`并发`）命中  这是索引/查询分词不对称时会静默失效的判据；
 - M5 验收判据有测试：`删掉派生索引 → 从 Ledger 全量重建 → 检索结果逐条一致`；

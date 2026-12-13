@@ -7,9 +7,9 @@ Decision-ID: platform-recheck
 
 ## Code
 
-- `components/HX-Sagasu/src/recall.ts`
-- `components/HX-Sagasu/src/adapters/registry.ts`
-- `components/HX-Sagasu/tests/registry-consistency.test.ts`
+- `infra/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/src/adapters/registry.ts`
+- `infra/HX-Sagasu/tests/registry-consistency.test.ts`
 
 ## Problem
 
@@ -78,7 +78,7 @@ zhihu_hot      "热搜"            → 0 条
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **255 tests / 255 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **255 tests / 255 pass / 0 fail**
 - **探测矩阵实测**（共 9 次调用，全部有返回或明确 0 条）：
   ```
   zhihu / zhihu_global / zhihu_user / zhihu_hot  → 全部 0 条（各 1-2 条查询）

@@ -7,7 +7,7 @@ Decision-ID: argo-wiring-three-constraints
 
 ## Code
 
-- `components/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/src/recall.ts`
 
 ## Problem
 
@@ -65,7 +65,7 @@ if (fetch === undefined) return []      // ← 静默变成"没有内容"
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **141 tests / 141 pass / 0 fail**（新增 9 项）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **141 tests / 141 pass / 0 fail**（新增 9 项）
 - 新测试覆盖三条约束：`cached 结果必须被拒绝`、`拒缓存必须在取数层也生效`、`请求引擎与实际路由不符 → 响亮失败`、`auto 模式不检查路由`、`真的 0 条才是合法空数组`、`缺 title 或 url 的条目被丢掉`、`协议错误抛 AdapterError 不返回空数组`、`ARGO_ENGINE 覆盖全部 argo 来源`、`第 1、2 层没有实现时不许静默变成 0 条`
 - **端到端实测（真会话，非夹具）**：`openArgoSession(spawn, python3, mcp_server.py)` → 「Rust 所有权」第 1 层 3 条掘金结果、「CSS 作用域」第 1+2 层共 6 条
 - **缓存约束实测生效**：`bilibili` 请求返回 `engines_used=["juejin"]` 的缓存 → 被拒绝，错误信息如实说明"这不是本次请求的引擎产出的内容"

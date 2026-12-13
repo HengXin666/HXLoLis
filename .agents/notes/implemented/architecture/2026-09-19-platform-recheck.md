@@ -7,7 +7,7 @@ Decision-ID: private-platform-reachability-recheck
 
 ## Code
 
-- `components/HX-Sagasu/src/adapters/registry.ts`
+- `infra/HX-Sagasu/src/adapters/registry.ts`
 
 ## Problem
 
@@ -86,7 +86,7 @@ X.com / Discord / Reddit / YouTube  ✖
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **311 tests / 311 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **311 tests / 311 pass / 0 fail**
 - **平台主页探测（10 个）**: 可达 6（小红书/知乎/微博/微信公众号/小黑盒 + 贴吧 403）/ 不可达 4（X/Discord/Reddit/YouTube）
 - **具体端点探测（6 个）**: 小红书 404、知乎 403+need_login、微博 200 但 HTML、贴吧 403、小黑盒 404、B站 412（缺 Referer）
 - **微博载荷核验**: `是JSON? false`，首 100 字为 `<!DOCTYPE html> …`

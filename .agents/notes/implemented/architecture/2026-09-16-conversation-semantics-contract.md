@@ -7,8 +7,8 @@ Decision-ID: conversation-semantics-contract
 
 ## Code
 
-- `components/HX-Sagasu/src/types.ts`
-- `components/HX-Sagasu/tests/sink.test.ts`
+- `infra/HX-Sagasu/src/types.ts`
+- `infra/HX-Sagasu/tests/sink.test.ts`
 
 ## Problem
 
@@ -52,7 +52,7 @@ HX-Sagasu 的目标要求在"对话式（论坛）语义中做精确理解：错
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **20 tests / 20 pass / 0 fail**（Node 内置 test runner + 原生 TS，零依赖零构建）；
+- `bash infra/HX-Sagasu/scripts/test.sh` → **20 tests / 20 pass / 0 fail**（Node 内置 test runner + 原生 TS，零依赖零构建）；
 - 三条验收判据各有对应测试：`端到端场景: 「楼主后来改口了吗」能回到具体楼层原文`（架构方案 §5.2 判据 #1）、`消融对比`（判据 #2）、`引用产出的是**原文**…` 与 `「楼上」…报歧义`（判据 #3）；
 - 归一化的两个真 bug 由测试抓到并修掉：自我更正标记后残留的"是"、句首填充词过度删除（`就是那个那个我们…` → 曾错误产出 `就是我们要…`）；
 - 测试刻意保留一条**锁死当前行为**的用例（`已知边界: 叠字不被折叠`），把"做不到"与"没做"区分开。

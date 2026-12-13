@@ -7,8 +7,8 @@ Decision-ID: coverage-count-must-rank
 
 ## Code
 
-- `components/HX-Sagasu/scripts/page.ts`
-- `components/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/scripts/page.ts`
+- `infra/HX-Sagasu/src/recall.ts`
 
 ## Problem
 
@@ -68,7 +68,7 @@ hits.push(...sourceBands(strong), ...sourceBands(weak), ...sourceBands(irrelevan
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **183 tests / 183 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **183 tests / 183 pass / 0 fail**
 - **基准题实测**（`curl -N .../api/search?q=GPT 文生图 提示词`）：修复前前 4 位是 crossref/pubmed/pubmed/pubmed；修复后前 4 位是 4 个 `gpt-image-2` 仓库
 - **截图实测**（无头 Chromium + CDP 驱动真实查询）抓出三个测试没覆盖的缺陷，全部修复并复验：
   1. **事件事后补发**：`source-settled` 写在 `Promise.all` 之后的循环里 → 全部事件在整层跑完时一次性涌出，`elapsedMs` 全≈整层耗时。**那正是"事后动画"**我声称要避免的东西。修到每个来源各自落定处发射，各来源耗时随即分化（561/648/651/650/652/706/758/764/1037/1628/4550ms）。

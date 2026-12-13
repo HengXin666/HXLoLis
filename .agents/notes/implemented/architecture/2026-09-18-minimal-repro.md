@@ -7,7 +7,7 @@ Decision-ID: minimal-repro
 
 ## Code
 
-- `components/HX-Sagasu/scripts/diag/minimal-repro.ts`
+- `infra/HX-Sagasu/scripts/diag/minimal-repro.ts`
 
 ## Problem
 
@@ -92,7 +92,7 @@ diag/ 下解析成:    file:///…/HX-Sagasu/src/fetchers.ts
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **280 tests / 280 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **280 tests / 280 pass / 0 fail**
 - **二分实测**：805 → 423 → 194 行，**始终 11 个超时**
 - **目录对照**：`scripts/_a.ts` = **11**，`scripts/diag/minimal-repro.ts` = **0**，`diag/z.ts` = **0**
 - **URL 解析对照**：两者解析成**同一个 URL**

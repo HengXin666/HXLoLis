@@ -139,7 +139,7 @@ def main() -> int:
     argo = Path(args.argo).expanduser()
     if not (argo / "scripts/mcp_server.py").is_file():
         print(f"[engine-probe] argo 未安装或路径不对: {argo}", file=sys.stderr)
-        print("  先跑: bash components/HX-Sagasu/scripts/install-argo.sh", file=sys.stderr)
+        print("  先跑: bash infra/HX-Sagasu/scripts/install-argo.sh", file=sys.stderr)
         return 2
 
     engines = [e.strip() for e in args.engines.split(",") if e.strip()] or DEFAULT_ENGINES

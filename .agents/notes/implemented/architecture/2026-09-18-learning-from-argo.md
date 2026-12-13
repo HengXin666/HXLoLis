@@ -8,8 +8,8 @@ Decision-ID: learning-from-argo
 
 ## Code
 
-- `components/HX-Sagasu/scripts/page.ts`
-- `components/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/scripts/page.ts`
+- `infra/HX-Sagasu/src/recall.ts`
 
 ## Problem
 
@@ -103,7 +103,7 @@ argo 的做法更彻底  用 `_quota_ratio` 在**路由阶段**就降低即将�
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **189 tests / 189 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **189 tests / 189 pass / 0 fail**
 - 新增测试中**反向断言**占多数：500 不许说成限流、无查询词时密度不影响结果、Q/A 标记不许改变密度
 - 界面实测（无头 Chromium + CDP）：证据块标签正常显示，且**抓到一次我自己引入的破坏** 
   把 CSS 规则插进了 `<script>` 内的 JS 代码中间，导致 `SyntaxError: Unexpected token '.'`、整个前端不渲染。

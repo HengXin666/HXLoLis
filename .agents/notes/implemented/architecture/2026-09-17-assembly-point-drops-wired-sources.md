@@ -7,7 +7,7 @@ Decision-ID: assembly-point-drops-wired-sources
 
 ## Code
 
-- `components/HX-Sagasu/src/fetchers.ts`
+- `infra/HX-Sagasu/src/fetchers.ts`
 
 ## Problem
 
@@ -70,7 +70,7 @@ export const AUTHORITATIVE_WHOLE_TIER: SourcePath = {
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **183 tests / 183 pass / 0 fail**（新增 4 项）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **183 tests / 183 pass / 0 fail**（新增 4 项）
 - 修复前后：`planFetchers({available:{authoritative}})` **1 个 → 12 个**
 - CLI 真网络端到端：`node scripts/sagasu.ts search 'Rust 所有权'` → `第 0 层: 12 条`、7 信号全绿、正确早停；返回 `github/7G-one/Don-t-Fear-the-Borrow-Checker...`、`wikipedia/Rust (编程语言)`、`mdn/属性的可枚举性和所有权`
 - 新增测试：模块级通路不丢实现、逐条登记优先于模块级通路、未提供模块时进 missing、第 0 层登记数 == 接线数

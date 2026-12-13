@@ -7,7 +7,7 @@ Decision-ID: fetcher-composition-point
 
 ## Code
 
-- `components/HX-Sagasu/src/fetchers.ts`
+- `infra/HX-Sagasu/src/fetchers.ts`
 
 ## Problem
 
@@ -69,7 +69,7 @@ assert.deepEqual(both, ['juejin'], ...)
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **160 tests / 160 pass / 0 fail**（新增 14 项）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **160 tests / 160 pass / 0 fail**（新增 14 项）
 - **端到端真实网络验证**：`planFetchers` 接齐三模块 → `missing: (无)` → `recall('Rust 所有权')` 第 1 层 6 条，含 B站真实视频与掘金原生结果
 - **检测范围修正的有效性验证**：修正前测试断言 `both === ['juejin']`（漏 bilibili），修正后 `DUAL_PATH` 含 `bilibili` 且新增一条测试锁住"适配器路径确实被检测到"
 - 新增测试覆盖：SOURCE_PLAN 覆盖全部非权威来源、rank 组合合法（恰好一个 primary）、理由非空、`bilibili` 主路是适配器、`juejin` 主路是原生、模块缺失进 missing、模块有但来源缺进 missing、全齐时 missing 为空、**主路缺失不自动降级**、能力检查在组装期、createdAt→snippet、冲突不静默覆盖、端到端失败带平台类别

@@ -7,8 +7,8 @@ Decision-ID: conclusion-overturned
 
 ## Code
 
-- `components/HX-Sagasu/scripts/sagasu.ts`
-- `components/HX-Sagasu/scripts/diag/minimal-repro.ts`
+- `infra/HX-Sagasu/scripts/sagasu.ts`
+- `infra/HX-Sagasu/scripts/diag/minimal-repro.ts`
 
 ## Problem
 
@@ -87,7 +87,7 @@ Decision-ID: conclusion-overturned
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **280 tests / 280 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **280 tests / 280 pass / 0 fail**
 - **重复实验**（本轮）：`sagasu.ts` = 11×5；`minimal-repro.ts` = 0×3；`_purejs.mjs` = 0×6（且更早有一次 11）
 - **类型剥离排除**：纯 JS 版在 `scripts/` 下仍 **11**
 - **`--explain` 块排除**：加上后仍 **0**

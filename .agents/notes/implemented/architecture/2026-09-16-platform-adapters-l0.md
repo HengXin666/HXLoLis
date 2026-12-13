@@ -7,7 +7,7 @@ Decision-ID: platform-adapters-l0
 
 ## Code
 
-- `components/HX-Sagasu/src/adapters/adapter.ts`
+- `infra/HX-Sagasu/src/adapters/adapter.ts`
 
 ## Problem
 
@@ -47,7 +47,7 @@ Decision-ID: platform-adapters-l0
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **64 tests / 64 pass / 0 fail**；
+- `bash infra/HX-Sagasu/scripts/test.sh` → **64 tests / 64 pass / 0 fail**；
 - 夹具取自**真实响应**（`tests/fixtures/bilibili-search.json`、`bilibili-replies.json`、`telegram-channel.json`，均于 2026-09-16 从线上采集）；
 - **线上端到端实测**（非夹具）：
   - `bilibili` → 12 层 / 12 参与者 / 9 条引用链 / **0 条推断** / 首楼 2026-09-12 / 指代解析出 op

@@ -7,8 +7,8 @@ Decision-ID: authoritative-engine-families
 
 ## Code
 
-- `components/HX-Sagasu/src/recall.ts`
-- `components/HX-Sagasu/tests/registry-consistency.test.ts`
+- `infra/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/tests/registry-consistency.test.ts`
 
 ## Problem
 
@@ -107,7 +107,7 @@ pypi, stackoverflow`
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **239 tests / 239 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **239 tests / 239 pass / 0 fail**
 - **探测证据**：26 个候选引擎，18 有产出 / 8 合法空 / **0 失败**
 - **组装点实测**：44 个登记来源 → **42 个取数器**（2 个缺适配器模块）
 - **四张表同步**：`SOURCES` / `SOURCE_PLAN` / `IMPL_OWNER` 都更新了（`DUAL_PATH` 无变化  新来源没有重叠实现）

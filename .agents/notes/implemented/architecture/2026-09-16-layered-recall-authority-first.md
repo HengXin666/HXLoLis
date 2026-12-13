@@ -7,7 +7,7 @@ Decision-ID: layered-recall-authority-first
 
 ## Code
 
-- `components/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/src/recall.ts`
 
 ## Problem
 
@@ -56,7 +56,7 @@ Decision-ID: layered-recall-authority-first
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **88 tests / 88 pass / 0 fail**；
+- `bash infra/HX-Sagasu/scripts/test.sh` → **88 tests / 88 pass / 0 fail**；
 - 三个失效模式各有测试：`权威层全部报错不算供给`、`降级必须可见（reachedTier=2）`、`0 条命中不构成充分但下降终止`；
 - **线上端到端实测**（非夹具）：查询 "transformer" → 到达层级 **0**、7 个来源全成功、21 条命中、**标识符覆盖 21/21**、第 1/2 层被跳过且写明原因；查询 "Rust 所有权" → 同样停在第 0 层，15 条命中、标识符覆盖 15/15；
 - 权威性定义有测试强制：第 0 层每个来源的 rationale 必须包含可验证身份概念，且必须有实现（`声明与实现不允许脱节`）；

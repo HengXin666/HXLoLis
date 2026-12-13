@@ -7,7 +7,7 @@ Decision-ID: argo-engine-probe
 
 ## Code
 
-- `components/HX-Sagasu/scripts/engine_probe.py`
+- `infra/HX-Sagasu/scripts/engine_probe.py`
 
 ## Problem
 
@@ -67,7 +67,7 @@ M0（"观测面可信"）一直挂着"需要重启验收"的状态：profile pat
 
 ## Verification
 
-- `python3 components/HX-Sagasu/scripts/engine_probe.py` → 首轮 `{"ok":10,"cached":2}`（juejin/bilibili 被缓存污染），复测稳定复现
+- `python3 infra/HX-Sagasu/scripts/engine_probe.py` → 首轮 `{"ok":10,"cached":2}`（juejin/bilibili 被缓存污染），复测稳定复现
 - **缓存缺陷有可复现实验**（写在 note 与脚本注释里）：同一查询先 zhihu 后 juejin → `used=['zhihu'] cached=True`；换全新查询 → `used=['juejin'] cached=False`
 - **"juejin/bilibili 被转发"这个错误结论被复测推翻**，两条路径都记录在案
 - argo 直连可用性：`initialize` + `tools/list` 正常，`tool` 数正常返回；`argo_search` 对中文查询返回相关中文结果（`Rust 程序设计语言 中文版`、知乎专栏、`rustcc.cn`）

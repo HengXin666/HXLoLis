@@ -7,7 +7,7 @@ Decision-ID: discoverability-and-docs
 
 ## Code
 
-- `components/HX-Sagasu/scripts/sagasu.ts`
+- `infra/HX-Sagasu/scripts/sagasu.ts`
 
 ## Problem
 
@@ -79,7 +79,7 @@ usage:  search / sources / query          ← 少了两个
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **311 tests / 311 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **311 tests / 311 pass / 0 fail**
 - **可发现性实测**: `sagasu`（无参数）现在输出 `fetch / query / search / sources / thread` **5 个**
 - **文档实测**: `status-qa.md` 从 102 行 → **157 行**（加摘要 + 更正 §2.2）
 - **§2.2 更正依据**: `url-safety.ts` / `readability.ts` / `verify-links.ts` / `fallback.ts`

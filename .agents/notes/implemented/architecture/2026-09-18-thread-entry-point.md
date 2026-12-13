@@ -8,8 +8,8 @@ Decision-ID: thread-entry-point
 
 ## Code
 
-- `components/HX-Sagasu/scripts/sagasu.ts`
-- `components/HX-Sagasu/src/thread.ts`
+- `infra/HX-Sagasu/scripts/sagasu.ts`
+- `infra/HX-Sagasu/src/thread.ts`
 
 ## Problem
 
@@ -91,7 +91,7 @@ CLI 第一版我用**凭印象的字段名**写显示层，实测三个全错：
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **222 tests / 222 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **222 tests / 222 pass / 0 fail**
 - **端到端实测**（真实 B站帖子 `BV1GJ411x7h7`，11 层）：
   ```
   帖子 bilibili:BV1GJ411x7h7  11 层

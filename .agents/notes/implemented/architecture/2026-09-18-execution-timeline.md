@@ -7,8 +7,8 @@ Decision-ID: execution-timeline
 
 ## Code
 
-- `components/HX-Sagasu/scripts/sagasu.ts`
-- `components/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/scripts/sagasu.ts`
+- `infra/HX-Sagasu/src/recall.ts`
 
 ## Problem
 
@@ -94,7 +94,7 @@ Decision-ID: execution-timeline
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **277 tests / 277 pass / 0 fail**（新增 2 条）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **277 tests / 277 pass / 0 fail**（新增 2 条）
 - **时间线实测**：`--explain` 正确显示 9 个来源"同时落定"（这是发现握手缓存 bug 的关键证据）
 - **握手修复实测**：失败 id 从"全是 1"变为"各不相同"（1/10/11）
 - **闸门实测**：8 个并发 → 落定依次错开 1327→8443ms，完全串行

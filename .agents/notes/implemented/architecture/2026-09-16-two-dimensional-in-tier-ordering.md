@@ -7,7 +7,7 @@ Decision-ID: two-dimensional-in-tier-ordering
 
 ## Code
 
-- `components/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/src/recall.ts`
 
 ## Problem
 
@@ -56,7 +56,7 @@ Decision-ID: two-dimensional-in-tier-ordering
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **132 tests / 132 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **132 tests / 132 pass / 0 fail**
 - 新测试：`匹配口径必须包含 bigram`（断言「组件」是匹配项、单字不是）、`bigram 只取含 CJK 的`（`webpack` 不得被切碎）、`排序口径: 排除完全无关`、`充分性口径比排序口径更严`、`同来源同标题只保留一条`、`跨来源同标题不合并`、`标题归一化只用于判同`
 - 两个旧测试在本轮**先失败后修正**（`层内按话题契合度稳定重排`、`覆盖度判据复现真实失效`）它们的失败是"阈值定 ≥2 会让法律论文排第一"这个真冲突的显影，不是测试写错
 - **线上实测**（修复前后对比）：

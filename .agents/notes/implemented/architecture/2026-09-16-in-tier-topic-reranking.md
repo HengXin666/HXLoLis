@@ -7,7 +7,7 @@ Decision-ID: in-tier-topic-reranking
 
 ## Code
 
-- `components/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/src/recall.ts`
 
 ## Problem
 
@@ -54,7 +54,7 @@ Decision-ID: in-tier-topic-reranking
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **113 tests / 113 pass / 0 fail**；
+- `bash infra/HX-Sagasu/scripts/test.sh` → **113 tests / 113 pass / 0 fail**；
 - 重排有测试：`层内按话题契合度稳定重排  相关结果不许被学科语料库埋掉`（断言 github 排到 crossref 之前，且**不丢结果**）；
 - **线上实测（修复前后对比）**：
   - `Rust 所有权`：修复前首位是《全民所有自然资源资产所有权委托代理模式探究》；修复后首位是 `7G-one/Don-t-Fear-the-Borrow-Checker`（借用检查器教程），前三位全部来自 GitHub

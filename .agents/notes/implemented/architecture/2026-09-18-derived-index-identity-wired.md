@@ -4,12 +4,12 @@ Status: implemented
 
 Decision-ID: derived-index-identity-wired
 
-- 相关: `components/HX-Sagasu/src/index-store.ts`（实现未变，此前**零调用方**）
+- 相关: `infra/HX-Sagasu/src/index-store.ts`（实现未变，此前**零调用方**）
 
 ## Code
 
-- `components/HX-Sagasu/scripts/sagasu.ts`
-- `components/HX-Sagasu/src/index-store.ts`
+- `infra/HX-Sagasu/scripts/sagasu.ts`
+- `infra/HX-Sagasu/src/index-store.ts`
 
 ## Problem
 
@@ -91,7 +91,7 @@ writeFileSync(sinkPath, ledger.toJSONL() + (ledger.size > 0 ? chr(10) : ''), 'ut
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **220 tests / 220 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **220 tests / 220 pass / 0 fail**
 - **端到端实测**（`search "Rust 所有权" --tier 0 --limit 3 --sink --index`）：
   `账本 /tmp/t.jsonl: 18/18 新增` · `索引 /tmp/t.idx: 18 张卡`
 - **身份校验三情形实测**：

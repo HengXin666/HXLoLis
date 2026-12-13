@@ -7,7 +7,7 @@ Decision-ID: query-variants
 
 ## Code
 
-- `components/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/src/recall.ts`
 
 ## Problem
 
@@ -89,7 +89,7 @@ Decision-ID: query-variants
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **298 tests / 298 pass / 0 fail**（新增 7 + 3 条）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **298 tests / 298 pass / 0 fail**（新增 7 + 3 条）
 - **测试抓到一个真 bug**：第一版把未命中的汉字**逐字 push**，于是 `阿司匹林` 变成
   `阿 司 匹 林`  **空格把中文词切碎了**，会毁掉中文后端的词项匹配。
   断言 `/阿司匹林/` 失败时实际值是 `阿 司 匹 林 interaction`。已改为**累积连续汉字**。

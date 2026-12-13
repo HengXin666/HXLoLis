@@ -8,7 +8,7 @@ Decision-ID: ablation-normalized-query-upstream
 
 ## Code
 
-- `components/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/src/recall.ts`
 
 ## Problem
 
@@ -81,7 +81,7 @@ const queryForSources = normalize(parseNegation(query).clean).normalized || quer
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **239 tests / 239 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **239 tests / 239 pass / 0 fail**
 - **新增 3 条消融测试**：
   1. **等价性**：错字查询与正确查询的上游收到值相同、命中集合逐条相同
   2. **不误改**：`Rust 所有权` 原样发出（容错不许变成静默改写）

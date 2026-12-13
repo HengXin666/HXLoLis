@@ -7,8 +7,8 @@ Decision-ID: link-verification
 
 ## Code
 
-- `components/HX-Sagasu/scripts/sagasu.ts`
-- `components/HX-Sagasu/src/verify-links.ts`
+- `infra/HX-Sagasu/scripts/sagasu.ts`
+- `infra/HX-Sagasu/src/verify-links.ts`
 
 ## Problem
 
@@ -70,7 +70,7 @@ Decision-ID: link-verification
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **288 tests / 288 pass / 0 fail**（新增 8 条）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **288 tests / 288 pass / 0 fail**（新增 8 条）
 - **关键断言都有针对性**：互证命中**不探活**（计数为 0）、403/500 归 `unverified`、超时归 `unverified`、内网地址**一次都不探**、`renderVerifyReport` 全好时返回空串
 - **端到端实测**（`search "Rust 所有权" --verify`）:
   ```

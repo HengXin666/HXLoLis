@@ -7,8 +7,8 @@ Decision-ID: hits-to-ledger-bridge
 
 ## Code
 
-- `components/HX-Sagasu/src/sink.ts`
-- `components/HX-Sagasu/tests/sink.test.ts`
+- `infra/HX-Sagasu/src/sink.ts`
+- `infra/HX-Sagasu/tests/sink.test.ts`
 
 ## Problem
 
@@ -56,7 +56,7 @@ ingest-truth.ts                      只处理**引擎真值**（哪个引擎坏
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **179 tests / 179 pass / 0 fail**（新增 12 项）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **179 tests / 179 pass / 0 fail**（新增 12 项）
 - 端到端：`sinkHits` 沉淀 → `buildIndex` → `query('所有权')` → 命中，且 `query()` 返回的 `cardId` 能在账本里查到（索引只存指针，正文留在账本）
 - 契约测试：url 永不进 quote、两者都空时拒绝造卡并计数、同内容重复沉淀是 no-op、同 URL 内容变了是另一张卡、`sourceTier` 必须显式给出、`argo:` 记为 metasearch
 - **一处自省**：我第一次写这项测试时断言 `found[0].card.quote`，而 `query()` 返回的是 `{cardId, score, matched}`**索引只存指针**。测试当场失败。这不是测试写错，是**我忘了自己定的契约**（"Ledger 是真相、Index 是派生品"）。修法是把断言改成"从 cardId 回账本取卡"，而这恰好让测试多验证了一条不变量：**索引里的 cardId 必须能在账本里查到，否则索引成了孤儿**。
