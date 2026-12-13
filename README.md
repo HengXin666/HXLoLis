@@ -24,7 +24,7 @@ HXLoLis/
 │   ├── HXLoLi-imouto/   # 私有内容仓库, 本地可明文编辑, 部署时加密
 │   ├── HXLoLi-Music/    # 音乐和字幕相关资源
 │   ├── HXLoLi-ANiMe/    # 动画数据相关资源
-│   ├── HXLoLi-DeskLyrics/  # 桌面歌词播放器, 歌词与博客逐像素一致
+│   ├── HXLoLi-DeskLyrics/  # HXLoLi Studio (仓库 HXLoLi-Studio): 博客写作, 播放器与桌面歌词
 │   └── .wt/             # 上面各仓库的 git worktree, 不入库
 └── components/          # 插件和组件仓库
 ```
