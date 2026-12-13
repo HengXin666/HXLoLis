@@ -8,7 +8,7 @@ Decision-ID: relax-ladder
 
 ## Code
 
-- `components/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/src/recall.ts`
 
 ## Problem
 
@@ -53,7 +53,7 @@ argo 的 `structured_relax_steps` 解了这个问题：**每步只撤一类条�
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **199 tests / 199 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **199 tests / 199 pass / 0 fail**
 - **实测**：
   ```
   "Rust 所有权 -GC"            → 1 步: exclude → "Rust 所有权"

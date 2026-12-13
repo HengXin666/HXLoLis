@@ -8,7 +8,7 @@ Decision-ID: benchmark-is-actually-fine
 
 ## Code
 
-- `components/HX-Sagasu/src/route-sources.ts`
+- `infra/HX-Sagasu/src/route-sources.ts`
 
 ## Problem
 
@@ -77,7 +77,7 @@ Decision-ID: benchmark-is-actually-fine
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **311 tests / 311 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **311 tests / 311 pass / 0 fail**
 - **排序分档实测**（直接打 `promote` 后的中间结果）: 前 5 条全是 `5 词 strong github`
 - **`genai` 分类实测**: `GPT 文生图 提示词` → `['genai']`
 - **GitHub 数据未漂移**: 直连 API 与本项目实现返回**同一批** `gpt-image-2` 仓库

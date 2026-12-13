@@ -8,7 +8,7 @@ Decision-ID: timeline-diagnosis
 
 ## Code
 
-- `components/HX-Sagasu/scripts/sagasu.ts`
+- `infra/HX-Sagasu/scripts/sagasu.ts`
 
 ## Problem
 
@@ -88,7 +88,7 @@ reddit       进入 +0  落定 +21165 FAIL   ← 它本就没后端
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **277 tests / 277 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **277 tests / 277 pass / 0 fail**
 - **时间线读数**：9 个来源进入 +10584ms / 落定 +25596ms（完全一致）
 - **闸门并发**：假 session 测 → 最大并发 **1**
 - **真实队列**：12 个并发经闸门 → **11 成功 / 1 失败**，落定依次错开

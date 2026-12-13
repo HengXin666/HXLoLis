@@ -7,7 +7,7 @@ Decision-ID: sufficiency-evidence-chain
 
 ## Code
 
-- `components/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/src/recall.ts`
 
 ## Problem
 
@@ -64,7 +64,7 @@ Decision-ID: sufficiency-evidence-chain
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **106 tests / 106 pass / 0 fail**；
+- `bash infra/HX-Sagasu/scripts/test.sh` → **106 tests / 106 pass / 0 fail**；
 - 三个新判据各有测试：`语种不吻合 → 必须下降`、`来源多样性`、`没有查询原文时不做语种判断`；
 - **能力边界有测试**：`已知边界: 同文字系统但话题无关时抓不到`，用的是线上真实的结果构成（中文论文 + 英文代码条目混排）；
 - 两个实现缺陷各有测试：`登记表里不允许重复 id`、`取数函数返回非数组 → 响亮报错`、`每个来源在一次召回里最多被取一次`、`SOURCES 与实现表双向一一对应`；

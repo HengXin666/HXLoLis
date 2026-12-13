@@ -7,9 +7,9 @@ Decision-ID: reachability-recheck
 
 ## Code
 
-- `components/HX-Sagasu/src/argo-source.ts`
-- `components/HX-Sagasu/src/adapters/registry.ts`
-- `components/HX-Sagasu/tests/argo-source.test.ts`
+- `infra/HX-Sagasu/src/argo-source.ts`
+- `infra/HX-Sagasu/src/adapters/registry.ts`
+- `infra/HX-Sagasu/tests/argo-source.test.ts`
 
 ## Problem
 
@@ -95,7 +95,7 @@ devto          "javascript" →  2 条
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **263 tests / 263 pass / 0 fail**（新增 2 条）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **263 tests / 263 pass / 0 fail**（新增 2 条）
 - **Telegram 复核**：`t.me` 三次连接超时、DNS 正常解析；同期 `example.com`/`developer.mozilla.org` HTTP 200
 - **duckduckgo 复核**：两组查询均 0 条；**同期 9 个引擎对照，除它外全部有产出**
 - **B站对照组**：`search → 5 条`、`thread → 11 层`（证明"平台层不是普遍坏了"）

@@ -7,7 +7,7 @@ Decision-ID: source-topic-routing
 
 ## Code
 
-- `components/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/src/recall.ts`
 
 ## Problem
 
@@ -102,7 +102,7 @@ Decision-ID: source-topic-routing
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **246 tests / 246 pass / 0 fail**（新增 7 条）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **246 tests / 246 pass / 0 fail**（新增 7 条）
 - **消融**（「阿司匹林 相互作用」，`maxTier=2` 强制跑完所有层）：
   ```
   A) 路由关: 调用 42 个来源 | 108336ms | 命中 21

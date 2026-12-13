@@ -7,9 +7,9 @@ Decision-ID: claim-verification
 
 ## Code
 
-- `components/HX-Sagasu/scripts/sagasu.ts`
-- `components/HX-Sagasu/src/verify-claims.ts`
-- `components/HX-Sagasu/tests/verify-claims.test.ts`
+- `infra/HX-Sagasu/scripts/sagasu.ts`
+- `infra/HX-Sagasu/src/verify-claims.ts`
+- `infra/HX-Sagasu/tests/verify-claims.test.ts`
 
 ## Problem
 
@@ -94,7 +94,7 @@ Decision-ID: claim-verification
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **324 tests / 324 pass / 0 fail**（新增 9 条）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **324 tests / 324 pass / 0 fail**（新增 9 条）
 - **9 条测试**: 切分/剥列表符/有据/无据（含「无据≠假」的渲染契约）/**partial 中间态**/
   coverage 可复核/空输入不崩/**单字不成词**
 - **端到端实测**（答案 3 条 + 真实账本 27 条）:

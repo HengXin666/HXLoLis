@@ -8,7 +8,7 @@ Decision-ID: argo-concurrency-unresolved
 
 ## Code
 
-- `components/HX-Sagasu/src/fetchers.ts`
+- `infra/HX-Sagasu/src/fetchers.ts`
 
 ## Problem
 
@@ -107,7 +107,7 @@ authoritative 的原生 HTTP），于是**它们不在 `claimed` 里 → 被整�
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **275 tests / 275 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **275 tests / 275 pass / 0 fail**
 - **wikipedia 修复**：`[argo/network]` → `[web/network]`
 - **闸门有效性**：经 `argoFetchers` 并发 11 个 → 成功 10/11
 - **并发对照**：绕过闸门并发 6 个 → 成功 2/6

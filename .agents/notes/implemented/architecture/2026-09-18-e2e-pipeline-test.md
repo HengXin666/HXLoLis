@@ -7,7 +7,7 @@ Decision-ID: e2e-pipeline-test
 
 ## Code
 
-- `components/HX-Sagasu/tests/e2e-pipeline.test.ts`
+- `infra/HX-Sagasu/tests/e2e-pipeline.test.ts`
 
 ## Problem
 
@@ -97,7 +97,7 @@ Decision-ID: e2e-pipeline-test
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **261 tests / 261 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **261 tests / 261 pass / 0 fail**
 - **变异检验（有效）**：`quoteOf` 返回固定值 → **8 条测试红**（含 2 条端到端），
   恢复后立即全绿
 - **变异检验（无效，记录在案）**：`sourceDigest` 排序反转 → 测试仍绿 

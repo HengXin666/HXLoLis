@@ -8,8 +8,8 @@ Decision-ID: cursor-multiturn-wired
 
 ## Code
 
-- `components/HX-Sagasu/scripts/sagasu.ts`
-- `components/HX-Sagasu/src/resolve.ts`
+- `infra/HX-Sagasu/scripts/sagasu.ts`
+- `infra/HX-Sagasu/src/resolve.ts`
 
 ## Problem
 
@@ -64,7 +64,7 @@ sagasu thread bilibili:BV1GJ411x7h7 --ask "楼上说得对吗" --at 6
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **236 tests / 236 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **236 tests / 236 pass / 0 fail**
 - **端到端实测**（真实 B站帖子 `BV1GJ411x7h7`，11 层）：
   ```
   $ sagasu thread bilibili:BV1GJ411x7h7 --ask "楼上说得对吗"

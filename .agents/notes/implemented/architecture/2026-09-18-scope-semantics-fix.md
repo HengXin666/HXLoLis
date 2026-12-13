@@ -7,7 +7,7 @@ Decision-ID: scope-semantics-fix
 
 ## Code
 
-- `components/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/src/recall.ts`
 
 ## Problem
 
@@ -74,7 +74,7 @@ failure: telegram-public not-applicable
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **267 tests / 267 pass / 0 fail**（新增 4 条）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **267 tests / 267 pass / 0 fail**（新增 4 条）
 - **修复前后对照实测**：
   ```
   ["channel"]      → ✅ → ✅

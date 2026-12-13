@@ -7,7 +7,7 @@ Decision-ID: argo-serial-gate
 
 ## Code
 
-- `components/HX-Sagasu/src/argo-gate.ts`
+- `infra/HX-Sagasu/src/argo-gate.ts`
 
 ## Problem
 
@@ -102,7 +102,7 @@ wikipedia   12035ms | duckduckgo 30057ms | reddit 30050ms
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **275 tests / 275 pass / 0 fail**（净增 3 条）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **275 tests / 275 pass / 0 fail**（净增 3 条）
 - **端到端实测**：
   ```
   修复前: 123 秒，exit=13，stdout 0 字节（挂死）

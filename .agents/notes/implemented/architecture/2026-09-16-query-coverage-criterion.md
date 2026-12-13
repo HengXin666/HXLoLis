@@ -7,7 +7,7 @@ Decision-ID: query-coverage-criterion
 
 ## Code
 
-- `components/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/src/recall.ts`
 
 ## Problem
 
@@ -56,7 +56,7 @@ Decision-ID: query-coverage-criterion
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **122 tests / 122 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **122 tests / 122 pass / 0 fail**
 - 判据有测试：`覆盖度判据复现真实失效`（断言 1/4 必须判否）、`覆盖度判据不误伤`（断言真实命中放行、`@codemirror/lang-rust` 必须判否）、`单查询词豁免`、`已知边界: 摘要凑词能骗过`
 - **线上实测（改动前后对比，同一组 9 个查询）**：
   - 改动前：`{"0":8}`  8/8 全停第 0 层

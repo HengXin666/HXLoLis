@@ -1,14 +1,14 @@
 [submodule "components/HX-Workflows"]
-	path = components/HX-Workflows
+	path = infra/HX-Workflows
 	url = https://github.com/HengXin666/HX-Workflows.git
 [submodule "components/HXLoLi-NaGaMe"]
-	path = components/HXLoLi-NaGaMe
+	path = blog/HXLoLi-NaGaMe
 	url = https://github.com/HengXin666/HXLoLi-NaGaMe.git
 [submodule "components/HX-Memory"]
-	path = components/HX-Memory
+	path = infra/HX-Memory
 	url = https://github.com/HengXin666/HX-Memory.git
 [submodule "components/HX-UI"]
-	path = components/HX-UI
+	path = infra/HX-UI
 	url = https://github.com/HengXin666/HX-UI.git
 [submodule "HXLoLi"]
 	path = blog/HXLoLi
@@ -23,10 +23,10 @@
 	path = blog/HXLoLi-imouto
 	url = https://github.com/HengXin666/HXLoLi-imouto.git
 [submodule "components/HX-AI-Review"]
-	path = components/HX-AI-Review
+	path = infra/HX-AI-Review
 	url = https://github.com/HengXin666/HX-AI-Review.git
 [submodule "utils/HX-DataLock"]
-	path = utils/HX-DataLock
+	path = infra/HX-DataLock
 	url = https://github.com/HengXin666/HX-DataLock.git
 [submodule "blog/HXLoLi-DeskLyrics"]
 	path = blog/HXLoLi-DeskLyrics

@@ -8,8 +8,8 @@ Decision-ID: fetch-entry-point
 
 ## Code
 
-- `components/HX-Sagasu/scripts/sagasu.ts`
-- `components/HX-Sagasu/src/url-safety.ts`
+- `infra/HX-Sagasu/scripts/sagasu.ts`
+- `infra/HX-Sagasu/src/url-safety.ts`
 
 ## Problem
 
@@ -125,7 +125,7 @@ $ sagasu fetch http://0177.0.0.1/
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **224 tests / 224 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **224 tests / 224 pass / 0 fail**
 - **SSRF 实测拦住**：`169.254.169.254`（云元数据）、`0177.0.0.1`（八进制环回，被规范化后拦下）
 - **两条路径实测**：
   ```

@@ -7,7 +7,7 @@ Decision-ID: gate-and-missing-code
 
 ## Code
 
-- `components/HX-Sagasu/src/argo-gate.ts`
+- `infra/HX-Sagasu/src/argo-gate.ts`
 
 ## Problem
 
@@ -94,7 +94,7 @@ if (running < limit) { const n = queue.shift(); if (n) n() }   // 只在有空�
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **277 tests / 277 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **277 tests / 277 pass / 0 fail**
 - **闸门放行日志**：`+10624ms` × 1、`+25635ms` × 10（暴露了缓存 rejection）
 - **直连 JSON-RPC**（绕过全部封装）：`reddit` 报 `引擎 reddit 超时 (>8s)`  那是 **argo 侧**的行为
 - **队列位置实验**：`reddit` 在队首/队中/队尾，**纯串行下都只失败它自己**（5 成功 / 1 失败）

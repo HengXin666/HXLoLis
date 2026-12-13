@@ -8,7 +8,7 @@ Decision-ID: port-not-fork
 
 ## Code
 
-- `components/HX-Sagasu/src/url-safety.ts`
+- `infra/HX-Sagasu/src/url-safety.ts`
 
 ## Problem
 
@@ -91,7 +91,7 @@ SSRF 防护。选它先做的理由：**这是安全边界，错了代价最大*
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **217 tests / 217 pass / 0 fail**（新增 18 条）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **217 tests / 217 pass / 0 fail**（新增 18 条）
 - **SSRF 测试覆盖 9 种真实绕过手法**：八进制环回、十六进制环回、单段整数、IPv4-mapped IPv6、localhost、云元数据端点 `169.254.169.254`、CGNAT、`::1`、`fc00::`
 - **CIDR 边界测试**：`100.64.0.0/10` 与 `172.16.0.0/12` 的上下边界各测一条（字符串前缀匹配会在这里算错）
 - **fake-ip 测试**：全占位段放行、**含任一真实私有 IP 仍拦截**

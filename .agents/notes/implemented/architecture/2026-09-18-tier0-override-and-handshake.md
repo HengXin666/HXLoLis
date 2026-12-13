@@ -7,7 +7,7 @@ Decision-ID: tier0-override-and-handshake
 
 ## Code
 
-- `components/HX-Sagasu/src/fetchers.ts`
+- `infra/HX-Sagasu/src/fetchers.ts`
 
 ## Problem
 
@@ -101,7 +101,7 @@ authoritative 的原生 HTTP），于是**它们不在 `claimed` 里 → 被整�
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **275 tests / 275 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **275 tests / 275 pass / 0 fail**
 - **wikipedia 修复实测**：`[argo/network]` → `[web/network]`（走回原生 HTTP）
 - **CLI 稳定性**：连跑 3 次，`exit=0`，19.1-25.9 秒，24 条命中，失败数恒为 12
 - **闸门验证**：经 `argoFetchers` 并发 11 个 → **成功 10 / 失败 1**（闸门正常）

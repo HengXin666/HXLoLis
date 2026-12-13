@@ -7,7 +7,7 @@ Decision-ID: thread-on-ui
 
 ## Code
 
-- `components/HX-Sagasu/scripts/page.ts`
+- `infra/HX-Sagasu/scripts/page.ts`
 
 ## Problem
 
@@ -79,7 +79,7 @@ isOp: t.author !== undefined && 'isOp' in t ? t.author.isOp === true : false
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **246 tests / 246 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **246 tests / 246 pass / 0 fail**
 - **界面端到端实测**（无头 Chromium + CDP，真实 B站帖子 `BV1GJ411x7h7`）：
   ```
   {"panel":true,"turns":11,"opTurns":2,"targets":1,

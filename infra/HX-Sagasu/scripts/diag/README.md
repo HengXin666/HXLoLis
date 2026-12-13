@@ -22,7 +22,7 @@ diag/ 下解析成:    file:///…/HX-Sagasu/src/fetchers.ts
 ## 复现
 
 ```bash
-cd components/HX-Sagasu
+cd infra/HX-Sagasu
 
 # 11 个超时
 cp scripts/diag/minimal-repro.ts scripts/_probe.ts

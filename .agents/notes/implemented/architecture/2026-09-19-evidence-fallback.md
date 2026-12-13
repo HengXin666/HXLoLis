@@ -7,8 +7,8 @@ Decision-ID: evidence-fallback
 
 ## Code
 
-- `components/HX-Sagasu/scripts/sagasu.ts`
-- `components/HX-Sagasu/src/fallback.ts`
+- `infra/HX-Sagasu/scripts/sagasu.ts`
+- `infra/HX-Sagasu/src/fallback.ts`
 
 ## Problem
 
@@ -65,7 +65,7 @@ Decision-ID: evidence-fallback
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **305 tests / 305 pass / 0 fail**（新增 7 条）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **305 tests / 305 pass / 0 fail**（新增 7 条）
 - **端到端**（`search "Rust 所有权"`）: 命中 24 条后输出 `结果不完整：2 个来源失败，以下是**已取到的部分证据**`
 - **`degraded` 分支**（注入 11 个必失败取数器）: `tier0 失败数: 11 | 命中: 0` → `等级: degraded | isDegraded: true`
   ```

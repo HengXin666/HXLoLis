@@ -7,8 +7,8 @@ Decision-ID: reply-tree
 
 ## Code
 
-- `components/HX-Sagasu/scripts/serve.ts`
-- `components/HX-Sagasu/src/reply-tree.ts`
+- `infra/HX-Sagasu/scripts/serve.ts`
+- `infra/HX-Sagasu/src/reply-tree.ts`
 
 ## Problem
 
@@ -73,7 +73,7 @@ Decision-ID: reply-tree
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **251 tests / 251 pass / 0 fail**（新增 5 条）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **251 tests / 251 pass / 0 fail**（新增 5 条）
 - **CLI 实测**（真实 B站帖子 `BV1GJ411x7h7`）：
   ```
   帖子 bilibili:BV1GJ411x7h7  11 层 | 回复树 根 3 深度 1

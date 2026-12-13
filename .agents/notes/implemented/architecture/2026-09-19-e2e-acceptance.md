@@ -7,7 +7,7 @@ Decision-ID: e2e-acceptance
 
 ## Code
 
-- `components/HX-Sagasu/src/resolve.ts`
+- `infra/HX-Sagasu/src/resolve.ts`
 
 ## Problem
 
@@ -95,7 +95,7 @@ Decision-ID: e2e-acceptance
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **311 tests / 311 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **311 tests / 311 pass / 0 fail**
   （改动期间曾打红 1 条，**已回滚**）
 - **全链路实测**:
   ```

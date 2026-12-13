@@ -9,7 +9,7 @@
   <a href="https://github.com/HengXin666/HXLoLi-NaGaMe"><img src="https://img.shields.io/badge/%E6%8F%92%E4%BB%B6-NaGaMe-3fb950?style=flat-square"></a>
 </p>
 
-<p align="center"><b>HXLoLi 的总库.</b><br>站点, 内容仓, 插件和组件各自独立成库, 在这里用 submodule 挂到同一个父目录</p>
+<p align="center"><b>HXLoLi 的总库.</b><br>站点, 内容仓, 基建和应用各自独立成库, 在这里按分区挂到同一个父目录</p>
 
 ---
 
@@ -25,9 +25,39 @@ HXLoLis/
 │   ├── HXLoLi-Music/    # 音乐和字幕相关资源
 │   ├── HXLoLi-ANiMe/    # 动画数据相关资源
 │   ├── HXLoLi-DeskLyrics/  # HXLoLi Studio (仓库 HXLoLi-Studio): 博客写作, 播放器与桌面歌词
+│   ├── HXLoLi-NaGaMe/   # 博客专用浏览器插件
 │   └── .wt/             # 上面各仓库的 git worktree, 不入库
-└── components/          # 插件和组件仓库
+├── infra/               # 基建, Agent 设施, 网络与服务, 库
+│   ├── hxoa/            # 把本机工作区映射给远端 AI 的读写与执行通道
+│   ├── HX-webx/         # 本地服务发现, 注册与自启
+│   ├── HX-Memory/       # 可插拔 Agent 记忆层
+│   ├── HX-AI-Review/    # 基于 CF 的代码与上下文审查
+│   ├── HX-Workflows/    # 自用 Workflows 总线
+│   ├── HX-Sagasu/       # 分层检索与召回 (本库内的目录)
+│   ├── HX-superagent/   # DeepSeek dsh-superagent 的 fork, 只作参考
+│   ├── HX-BCP/          # 浏览器, 缓存代理与指纹浏览器统一接入
+│   ├── HX-HIM/          # 通用缓存代理与可视化前端, 仅本地
+│   ├── HX-CF-Drive/     # Cloudflare 上的 Telegram 网盘网关
+│   ├── HX-UI/           # React 组件库与文档站
+│   └── HX-DataLock/     # 公共存储可读, 写入方不可读的加密 SDK
+├── apps/                # 独立应用
+│   ├── HX-AIOA/         # HengXin All In One App
+│   ├── aioa-private-plugins/  # HX-AIOA 私有插件
+│   ├── HX-Email/        # 邮箱聚合收发
+│   ├── HX-Top/          # 低开销任务管理器
+│   ├── HX-WXim/         # 把微信输入法搬到 Linux 上
+│   ├── wxv-ime/         # HX-WXim 的衍生服务, fcitx5 按住说话云语音输入
+│   └── HX-Blueprint-Demo/  # 蓝图演示 (本库内的目录)
+└── components/ utils/   # 旧路径软链, 只为兼容还在跑的进程, 不入库
 ```
+
+分区和 HX-Home 的 `repos.tsv` 一致. 新仓库按它的分区放进 `blog/` `infra/` `apps/`, 再更新 HX-Home 的 `repos.local.tsv` 并跑 `python3 scripts/link.py`. 挂在 HX-webx 自启的服务, 搬家后要同步改它的 workdir
+
+## 分支与 worktree
+
+- 新任务在原仓库开分支, 不复制仓库, 不建 `<仓库>-xxx` 同级目录
+- 必须并行时才开 worktree. 博客仓库建在 `blog/.wt/<名称>`, 其他仓库建在 `<仓库>/.wt/<名称>`
+- PR 合入后删分支和 worktree
 
 ## 本地预览私有内容
 

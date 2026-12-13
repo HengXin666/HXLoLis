@@ -7,8 +7,8 @@ Decision-ID: platform-visibility
 
 ## Code
 
-- `components/HX-Sagasu/scripts/page.ts`
-- `components/HX-Sagasu/src/adapters/registry.ts`
+- `infra/HX-Sagasu/scripts/page.ts`
+- `infra/HX-Sagasu/src/adapters/registry.ts`
 
 ## Problem
 
@@ -104,7 +104,7 @@ assert.deepEqual(dupes, [], ...)
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **228 tests / 228 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **228 tests / 228 pass / 0 fail**
 - **端点实测**：`curl /api/platforms` → `total: 12 | ready: 2`，X 条目只有 `['x']`
 - **界面实测**（无头 Chromium + CDP，DOM 探针）：
   `{"panel":true,"items":12,"head":"平台可用性 2/12 可用","first":"B站 ready 2026-09-16 实测…"}`，

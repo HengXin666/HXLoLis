@@ -7,7 +7,7 @@ Decision-ID: request-timeout
 
 ## Code
 
-- `components/HX-Sagasu/src/argo-source.ts`
+- `infra/HX-Sagasu/src/argo-source.ts`
 
 ## Problem
 
@@ -103,7 +103,7 @@ const send = (obj, timeoutMs = 90_000) => {
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **274 tests / 274 pass / 0 fail**（新增 2 条）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **274 tests / 274 pass / 0 fail**（新增 2 条）
 - **CLI 实测（修复前 → 后）**：
   ```
   修复前: exit=13 | stdout 0 字节 | warning: unsettled top-level await

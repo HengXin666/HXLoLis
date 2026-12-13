@@ -10,4 +10,21 @@ node_modules
 /blog/.wt/
 # 博客子仓的临时 worktree (建在 blog/ 下的同级目录)
 /blog/*-wt-*/
-/blog/HXLoLi-Music-imgfix/
+# 旧路径兼容软链, 仓库已拆进 blog/ infra/ apps/
+/components/
+/utils/
+# 各仓库自己的 worktree
+.wt/
+# 独立仓库, 不是 submodule
+/infra/hxoa/
+/infra/HX-webx/
+/infra/HX-HIM/
+/infra/HX-BCP/
+/infra/HX-CF-Drive/
+/infra/HX-superagent/
+/apps/HX-AIOA/
+/apps/aioa-private-plugins/
+/apps/HX-Email/
+/apps/HX-Top/
+/apps/HX-WXim/
+/apps/wxv-ime/

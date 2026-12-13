@@ -7,8 +7,8 @@ Decision-ID: bilibili-related
 
 ## Code
 
-- `components/HX-Sagasu/scripts/sagasu.ts`
-- `components/HX-Sagasu/src/adapters/bilibili.ts`
+- `infra/HX-Sagasu/scripts/sagasu.ts`
+- `infra/HX-Sagasu/src/adapters/bilibili.ts`
 
 ## Problem
 
@@ -59,7 +59,7 @@ Decision-ID: bilibili-related
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **311 tests / 311 pass / 0 fail**（新增 6 条）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **311 tests / 311 pass / 0 fail**（新增 6 条）
 - **6 条测试都针对失败路径**：HTTP 非 200 抛、`code !== 0` 抛、非 JSON 抛、缺 bvid 的条目被滤、limit 生效  **没有一条只测 happy path**
 - **端到端**（`thread bilibili:BV1GJ411x7h7 --related --limit 6`）:
   ```

@@ -197,7 +197,7 @@ def main() -> int:
 
     argo = os.path.expanduser(args.argo)
     if not os.path.isfile(os.path.join(argo, "scripts", "search.py")):
-        print(f"[engine-truth] argo 未安装: {argo}\n  先跑 components/HX-Sagasu/scripts/install-argo.sh", file=sys.stderr)
+        print(f"[engine-truth] argo 未安装: {argo}\n  先跑 infra/HX-Sagasu/scripts/install-argo.sh", file=sys.stderr)
         return 2
 
     state = load_engine_state(argo)

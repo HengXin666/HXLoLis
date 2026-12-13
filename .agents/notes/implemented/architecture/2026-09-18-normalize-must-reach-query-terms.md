@@ -8,7 +8,7 @@ Decision-ID: normalize-must-reach-query-terms
 
 ## Code
 
-- `components/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/src/recall.ts`
 
 ## Problem
 
@@ -96,7 +96,7 @@ Decision-ID: normalize-must-reach-query-terms
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **233 tests / 233 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **233 tests / 233 pass / 0 fail**
 - **实测四条查询**（修复前 → 修复后）：
   ```
   "微薄 热搜"              → ["微薄","热搜"]                  → ["微博","热搜"]

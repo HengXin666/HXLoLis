@@ -7,7 +7,7 @@ Decision-ID: dead-event-wired
 
 ## Code
 
-- `components/HX-Sagasu/scripts/page.ts`
+- `infra/HX-Sagasu/scripts/page.ts`
 
 ## Problem
 
@@ -75,7 +75,7 @@ SyntaxError [ERR_INVALID_TYPESCRIPT_SYNTAX]: Expected a semicolon
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **311 tests / 311 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **311 tests / 311 pass / 0 fail**
 - **界面实测**（`HX_SAGASU_PORT=8790`）: `HOME 200 / 20788 bytes`；`source-started` 处理 5 处；排队显示逻辑 1 处
 - **SSE 流实测**（`/api/search?q=Rust 所有权`）: **24280 字节**
   ```

@@ -7,7 +7,7 @@ Decision-ID: genai-topic-and-failed-fixes
 
 ## Code
 
-- `components/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/src/recall.ts`
 
 ## Problem
 
@@ -101,7 +101,7 @@ Decision-ID: genai-topic-and-failed-fixes
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **311 tests / 311 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **311 tests / 311 pass / 0 fail**
   （两次排序改动期间曾打红 1-2 条，**已全部回滚**）
 - **分类实测**: `GPT 文生图 提示词` → `['genai']`；`阿司匹林 相互作用` → `['biomedical']`；`Rust 所有权` → `['code']`
 - **覆盖数实测**: `queryTerms` 5 个 term（含同一实词的两个 bigram）vs 实际覆盖数 2/1/1/0

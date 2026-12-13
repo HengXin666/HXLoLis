@@ -8,8 +8,8 @@ Decision-ID: engine-breadth-and-skip-cache
 
 ## Code
 
-- `components/HX-Sagasu/src/recall.ts`
-- `components/HX-Sagasu/tests/registry-consistency.test.ts`
+- `infra/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/tests/registry-consistency.test.ts`
 
 ## Problem
 
@@ -72,7 +72,7 @@ argo 已把 140 个引擎按 **19 个能力族**组织好（`web_general`/`acade
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **190 tests / 190 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **190 tests / 190 pass / 0 fail**
 - **接入前逐个探测**: 13 个引擎里 12 个报 `argo/unsupported`（`engines_used` 不符）
 - **接入后**: 13 个**全部不再报错**；3 个有产出，10 个返回合法空结果
 - **等价性对照**（`juejin`，同 query）: argo 直调 9 条 → 走完整 recall 9 条，**0 缺失**

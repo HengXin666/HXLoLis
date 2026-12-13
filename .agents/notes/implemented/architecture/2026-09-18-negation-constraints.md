@@ -8,7 +8,7 @@ Decision-ID: negation-constraints
 
 ## Code
 
-- `components/HX-Sagasu/src/recall.ts`
+- `infra/HX-Sagasu/src/recall.ts`
 
 ## Problem
 
@@ -69,7 +69,7 @@ argo 的引擎可以借，但"怎么理解用户说的话"不该外包。
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **195 tests / 195 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **195 tests / 195 pass / 0 fail**
 - **实测四条查询**（修复后）：
   ```
   "除了百度的搜索引擎"     排除: ["百度"]  clean: "搜索引擎"

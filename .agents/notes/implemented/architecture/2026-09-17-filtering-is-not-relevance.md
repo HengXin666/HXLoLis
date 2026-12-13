@@ -7,7 +7,7 @@ Decision-ID: filtering-is-not-relevance
 
 ## Code
 
-- `components/HX-Sagasu/src/resolve.ts`
+- `infra/HX-Sagasu/src/resolve.ts`
 
 ## Problem
 
@@ -60,7 +60,7 @@ return [...all].sort((a, b) => score(b) - score(a))   // 稳定排序
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **167 tests / 167 pass / 0 fail**（新增 3 项）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **167 tests / 167 pass / 0 fail**（新增 3 项）
 - **修复前后实测对比**（真实形态的 4 楼帖子）：
   - 修复前：`楼主后来改口了吗` → `relevantFloors = 0 条`
   - 修复后：`楼主后来改口了吗` → `f1, f3`（楼主的两条发言）

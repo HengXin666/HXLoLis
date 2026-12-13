@@ -7,8 +7,8 @@ Decision-ID: capability-claims-need-evidence
 
 ## Code
 
-- `components/HX-Sagasu/src/adapters/telegram.ts`
-- `components/HX-Sagasu/tests/registry-consistency.test.ts`
+- `infra/HX-Sagasu/src/adapters/telegram.ts`
+- `infra/HX-Sagasu/tests/registry-consistency.test.ts`
 
 ## Problem
 
@@ -82,7 +82,7 @@ for (const id of reg) {
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **145 tests / 145 pass / 0 fail**（净增 4 项：3 条 Telegram 搜索 + 1 条双路检测；另改写 2 条旧断言）
+- `bash infra/HX-Sagasu/scripts/test.sh` → **145 tests / 145 pass / 0 fail**（净增 4 项：3 条 Telegram 搜索 + 1 条双路检测；另改写 2 条旧断言）
 - **真网络实测**（不是夹具）：`makeTelegramAdapter().search('durov telegram', {limit:3})` → 3 条真实帖子；`durov zzzznotfound` → `[]`；`Rust 所有权` → `AdapterError(unsupported)` 且消息含"频道"
 - **新夹具来自真实响应**：`tests/fixtures/telegram-search.html`（`t.me/s/durov?q=telegram`，20 KB，保留 3 个 data-post 块）
 - **`IMPL_OWNER` 表在写入时立刻抓到一处遗漏**：11 个第 0 层来源没有登记归属 → 补齐后才转绿。**这条测试第一次运行就证明了自己有用。**

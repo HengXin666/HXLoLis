@@ -7,7 +7,7 @@ Decision-ID: source-title-is-evidence
 
 ## Code
 
-- `components/HX-Sagasu/src/authoritative.ts`
+- `infra/HX-Sagasu/src/authoritative.ts`
 
 ## Problem
 
@@ -58,7 +58,7 @@ pubmed | PubMed 39687182
 
 ## Verification
 
-- `bash components/HX-Sagasu/scripts/test.sh` → **124 tests / 124 pass / 0 fail**
+- `bash infra/HX-Sagasu/scripts/test.sh` → **124 tests / 124 pass / 0 fail**
 - 三条新测试锁定契约：`标题必须是 esummary 给的真实标题`（并断言多 id 是**一次**批量请求）、`拿不到摘要时退回 id 但不丢结果`、`esearch 返回 0 条时不再发第二次请求`
 - 被推翻的旧断言（`标题必须是 \`PubMed \\d+\``）已就地删除，不是追加
 - **线上实测**：`PubMed 24558651` → `Rust fungi and global change.`；「p53 基因突变与肿瘤」的首位命中为 `Understanding p53 functions through p53 antibodies.`，覆盖 4/4
