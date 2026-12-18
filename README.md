@@ -36,6 +36,7 @@ HXLoLis/
 │   ├── HX-Sagasu/       # 分层检索与召回 (本库内的目录)
 │   ├── HX-superagent/   # DeepSeek dsh-superagent 的 fork, 只作参考
 │   ├── HX-BCP/          # 浏览器, 缓存代理与指纹浏览器统一接入
+│   ├── hx-pxy/          # 出口控制面, 唯一源码; HX-BCP 与 HX-Jungle 以子模块自动跟随
 │   ├── HX-HIM/          # 通用缓存代理与可视化前端, 仅本地
 │   ├── HX-CF-Drive/     # Cloudflare 上的 Telegram 网盘网关
 │   ├── HX-UI/           # React 组件库与文档站

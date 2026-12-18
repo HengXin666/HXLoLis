@@ -31,3 +31,7 @@
 [submodule "blog/HXLoLi-DeskLyrics"]
 	path = blog/HXLoLi-DeskLyrics
 	url = https://github.com/HengXin666/HXLoLi-Studio.git
+[submodule "hx-pxy"]
+	path = infra/hx-pxy
+	url = https://github.com/HengXin666/hx-pxy.git
+	branch = main
