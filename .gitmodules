@@ -35,3 +35,6 @@
 	path = infra/hx-pxy
 	url = https://github.com/HengXin666/hx-pxy.git
 	branch = main
+[submodule "tools/HX-UserScripts"]
+	path = tools/HX-UserScripts
+	url = https://github.com/HengXin666/HX-UserScripts.git

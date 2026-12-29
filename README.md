@@ -49,10 +49,12 @@ HXLoLis/
 │   ├── HX-WXim/         # 把微信输入法搬到 Linux 上
 │   ├── wxv-ime/         # HX-WXim 的衍生服务, fcitx5 按住说话云语音输入
 │   └── HX-Blueprint-Demo/  # 蓝图演示 (本库内的目录)
+├── tools/               # 工具, 脚本与实验
+│   └── HX-UserScripts/  # 自用浏览器用户脚本 (B 站首页推荐, GitHub 图片放大)
 └── components/ utils/   # 旧路径软链, 只为兼容还在跑的进程, 不入库
 ```
 
-分区和 HX-Home 的 `repos.tsv` 一致. 新仓库按它的分区放进 `blog/` `infra/` `apps/`, 再更新 HX-Home 的 `repos.local.tsv` 并跑 `python3 scripts/link.py`. 挂在 HX-webx 自启的服务, 搬家后要同步改它的 workdir
+分区和 HX-Home 的 `repos.tsv` 一致. 新仓库按它的分区放进 `blog/` `infra/` `apps/` `tools/`, 再更新 HX-Home 的 `repos.local.tsv` 并跑 `python3 scripts/link.py`. 挂在 HX-webx 自启的服务, 搬家后要同步改它的 workdir
 
 ## 分支与 worktree
 
